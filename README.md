@@ -6,7 +6,7 @@
 
 Building reliable end-to-end products with **Flutter, FastAPI, PostgreSQL and Python**.
 
-[![Mealio](https://img.shields.io/badge/Flagship-Mealio-2ea44f?style=for-the-badge)](https://github.com/Pavel404-dev/Mealio)
+[![Tarelino](https://img.shields.io/badge/Flagship-Tarelino-2ea44f?style=for-the-badge)](https://github.com/Pavel404-dev/Mealio)
 [![GitHub](https://img.shields.io/badge/GitHub-Pavel404--dev-181717?style=for-the-badge&logo=github)](https://github.com/Pavel404-dev)
 
 </div>
@@ -17,7 +17,7 @@ Building reliable end-to-end products with **Flutter, FastAPI, PostgreSQL and Py
 
 I'm a software developer focused on building complete products across **mobile, backend and data**.
 
-My main project is **[Mealio](https://github.com/Pavel404-dev/Mealio)** — an AI-powered meal-planning product with a Flutter mobile client and a FastAPI/PostgreSQL backend.
+My main project is **[Tarelino](https://github.com/Pavel404-dev/Mealio)** — an AI-powered meal-planning product with a Flutter mobile client and a FastAPI/PostgreSQL backend.
 
 I care about engineering beyond making a feature simply work:
 
@@ -33,7 +33,7 @@ I care about engineering beyond making a feature simply work:
 
 ## Featured projects
 
-### 🥗 [Mealio](https://github.com/Pavel404-dev/Mealio)
+### 🥗 [Tarelino](https://github.com/Pavel404-dev/Mealio)
 
 **AI-powered meal planning, pantry, nutrition and shopping platform.**
 
@@ -147,7 +147,7 @@ For important functionality I think about **failure paths, security, concurrency
 
 ## Current focus
 
-🥗 Building **Mealio** toward a complete mobile product
+🥗 Building **Tarelino** toward a complete mobile product
 
 🔐 Improving authentication, security and session correctness
 
@@ -163,6 +163,6 @@ For important functionality I think about **failure paths, security, concurrency
 
 ### Build products. Verify them. Improve them.
 
-[Explore Mealio →](https://github.com/Pavel404-dev/Mealio)
+[Explore Tarelino →](https://github.com/Pavel404-dev/Mealio)
 
 </div>
